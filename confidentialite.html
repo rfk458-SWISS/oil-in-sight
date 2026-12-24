@@ -10,7 +10,7 @@
 <header><a href="index.html" class="marque">Oil in Sight</a></header>
 <main>
 <h1>Politique de confidentialité</h1>
-<p class="version">Version du 18 décembre 2026. Elle décrit ce que fait l’application Oil in Sight pour Android, en phase de test.</p>
+<p class="version">Version du 24 décembre 2026. Elle décrit ce que fait l’application Oil in Sight pour Android, en phase de test.</p>
 
 <h2>1. Qui est responsable</h2>
 <p>Oil in Sight, Suisse.<br>Contact : <a href="mailto:oilinsight.app@gmail.com">oilinsight.app@gmail.com</a></p>
@@ -35,8 +35,16 @@
 <p>Dans le choix d’un lieu, « Adresse d’un contact » ouvre l’écran des contacts de votre téléphone. L’application n’a pas accès à vos contacts : elle reçoit seulement l’adresse et le nom du contact que vous touchez. L’adresse est cherchée comme un texte que vous auriez tapé (voir la section 4). Le nom reste sur votre téléphone. Si vous ne choisissez pas ce lieu, rien n’est gardé.</p>
 <h3>Votre app de navigation</h3>
 <p>Pour vous proposer votre app de navigation, l’application lit sur votre téléphone la liste des apps qui savent ouvrir une adresse. Cette liste ne quitte pas le téléphone ; seul votre choix y est gardé.</p>
+<h3>Le ticket de la pompe, si vous le photographiez</h3>
+<p>Votre téléphone lit les litres, le prix et le montant. La photo n’est jamais envoyée ; elle s’efface si vous n’enregistrez pas le plein. Le prix lu part comme une proposition de prix seulement si vous l’envoyez.</p>
+<h3>La lecture des photos</h3>
+<p>Elle utilise un module de Google (ML Kit) qui fonctionne sur votre téléphone : les photos et leur texte ne partent pas chez Google. Ce module envoie à Google des mesures techniques sur son fonctionnement : modèle du téléphone, version de l’application, durée et erreurs de lecture.</p>
+<h3>Les alertes, si vous les allumez</h3>
+<p>Votre téléphone relit les prix de temps en temps, même quand l’application est fermée, et vous avertit. Il garde pour cela le dernier lieu affiché dans l’application, sur le téléphone. Votre position n’est jamais lue quand l’application est fermée.</p>
+<h3>Un trajet gardé pour hors ligne</h3>
+<p>Quand vous le demandez, les morceaux de carte le long de la route sont copiés sur votre téléphone. Le service de cartes voit quels morceaux sont copiés.</p>
 <h3>Ce qui reste sur votre téléphone</h3>
-<p>Vos réglages, vos véhicules, vos lieux (domicile, travail, favoris), vos stations favorites, vos avis, vos photos de panneau et de véhicule, votre photo de profil. Rien de tout cela n’est envoyé.</p>
+<p>Vos réglages, vos véhicules, vos lieux (domicile, travail, favoris), vos stations favorites, vos avis, vos pleins, vos photos de panneau, de ticket et de véhicule, votre photo de profil, vos trajets gardés, vos alertes. Rien de tout cela n’est envoyé.</p>
 
 <h2>3. Pourquoi, et sur quelle base</h2>
 <ul>
@@ -51,12 +59,18 @@
 <table>
 <tr><th>Service</th><th>Ce qu’il reçoit</th><th>Où</th></tr>
 <tr><td>Google Firebase Authentication</td><td>Mail, mot de passe, connexions</td><td>États-Unis et Europe</td></tr>
-<tr><td>GitHub (Microsoft)</td><td>Prix proposés, photos, signalements ; l’application y lit les prix du jour</td><td>États-Unis</td></tr>
-<tr><td>FOSSGIS e.V. (serveurs d’itinéraires OSRM et Valhalla)</td><td>Points de départ, d’arrivée et stations d’un trajet ; le point de départ de la zone atteignable</td><td>Allemagne</td></tr>
+<tr><td>GitHub (Microsoft)</td><td>Prix proposés, photos, signalements ; l’application y lit les prix des stations</td><td>États-Unis</td></tr>
+<tr><td>Projet OSRM (serveur d’itinéraires)</td><td>Points de départ, d’arrivée et stations d’un trajet</td><td>Suisse</td></tr>
+<tr><td>FOSSGIS e.V. (serveurs d’itinéraires OSRM et Valhalla)</td><td>Points de départ, d’arrivée et stations d’un trajet ; le point de départ de la zone atteignable</td><td>Suisse (OSRM), Allemagne (Valhalla)</td></tr>
 <tr><td>Komoot (recherche de lieux Photon)</td><td>Le texte cherché et votre région, à 10 km près</td><td>Allemagne</td></tr>
 <tr><td>swisstopo, Géoplateforme IGN</td><td>Le texte cherché, y compris l’adresse d’un contact que vous choisissez ; la zone de carte affichée (vue satellite)</td><td>Suisse, France</td></tr>
 <tr><td>Ministère français de l’Économie (prix des carburants)</td><td>Votre zone, à environ 1 km près, pour les stations françaises autour de vous</td><td>France</td></tr>
-<tr><td>OpenFreeMap, unpkg</td><td>La zone de carte affichée ; le chargement du module de carte</td><td>Europe, États-Unis</td></tr>
+<tr><td>Office fédéral de l’énergie (bornes de recharge)</td><td>La borne dont vous ouvrez la fiche, ou les bornes proches</td><td>Suisse</td></tr>
+<tr><td>ODRÉ (bornes de recharge françaises)</td><td>Votre zone ou celle de votre trajet, à environ 1 km près</td><td>France</td></tr>
+<tr><td>E-Control, goriva.si (prix en Autriche et en Slovénie)</td><td>Votre zone ou celle de votre trajet, à environ 1 km près</td><td>Autriche, Slovénie</td></tr>
+<tr><td>Ministères italien, croate, espagnol et portugais (prix des carburants)</td><td>Rien sur vous : la liste du pays entier, seulement si votre trajet ou la carte y passe</td><td>Italie, Croatie, Espagne, Portugal</td></tr>
+<tr><td>Google ML Kit (lecture des photos)</td><td>Des mesures techniques, jamais la photo ni son texte</td><td>États-Unis</td></tr>
+<tr><td>OpenFreeMap, unpkg</td><td>La zone de carte affichée ou gardée hors ligne ; le chargement du module de carte</td><td>Europe, États-Unis</td></tr>
 <tr><td>Banque centrale européenne (taux de change)</td><td>Rien sur vous : la même demande pour tous (le taux du jour, et les taux des trois dernières années quand vous comptez en euros et qu’un plein payé en francs attend le taux de son jour)</td><td>Union européenne (siège à Francfort)</td></tr>
 </table>
 <p>Ces services voient aussi l’adresse internet de votre téléphone, comme tout site visité. Les autres sources de l’application (marché et cours du dollar de la Réserve fédérale américaine, niveau du Rhin) ne reçoivent aucune donnée sur vous. Si vous ouvrez un trajet dans l’app de navigation que vous avez choisie (Google Maps, Waze ou une autre), elle reçoit le point de destination et son nom, et ses propres règles s’appliquent.</p>
@@ -75,6 +89,7 @@
 <ul>
 <li><strong>Supprimer votre compte</strong> : dans l’application, Paramètres, Votre compte, « Supprimer mon compte ». Ou sur demande : <a href="supprimer-mon-compte.html">supprimer mon compte</a>.</li>
 <li><strong>Vous déconnecter</strong> : Paramètres, Votre compte, « Se déconnecter ».</li>
+<li><strong>Éteindre les alertes</strong> : Paramètres, Alertes.</li>
 <li><strong>Retirer la position ou l’appareil photo</strong> : réglages de votre téléphone, Applications, Oil in Sight, Autorisations.</li>
 <li><strong>Obtenir une copie de vos données, les corriger, faire effacer vos propositions ou vous opposer à un traitement</strong> : écrivez à <a href="mailto:oilinsight.app@gmail.com">oilinsight.app@gmail.com</a> depuis l’adresse de votre compte.</li>
 </ul>
