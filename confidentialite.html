@@ -38,7 +38,7 @@
 <h3>Le ticket de la pompe, si vous le photographiez</h3>
 <p>Votre téléphone lit les litres, le prix et le montant. La photo n’est jamais envoyée ; elle s’efface si vous n’enregistrez pas le plein. Le prix lu part comme une proposition de prix seulement si vous l’envoyez.</p>
 <h3>La lecture des photos</h3>
-<p>Elle utilise un module de Google (ML Kit) qui fonctionne sur votre téléphone : les photos et leur texte ne partent pas chez Google. Ce module envoie à Google des mesures techniques sur son fonctionnement : modèle du téléphone, version de l’application, durée et erreurs de lecture.</p>
+<p>Elle utilise un module de Google (ML Kit) qui fonctionne sur votre téléphone : les photos et leur texte ne partent pas chez Google. Ce module envoie à Google des mesures techniques sur son fonctionnement : modèle du téléphone et version d’Android, nom et version de l’application, taille de l’image, durée et erreurs de lecture, un identifiant du téléphone et un identifiant de l’installation. Google s’en sert pour le diagnostic et ses statistiques d’utilisation du module.</p>
 <h3>Les alertes, si vous les allumez</h3>
 <p>Votre téléphone relit les prix de temps en temps, même quand l’application est fermée, et vous avertit. Il garde pour cela le dernier lieu affiché dans l’application, sur le téléphone. Votre position n’est jamais lue quand l’application est fermée.</p>
 <h3>Un trajet gardé pour hors ligne</h3>
@@ -69,7 +69,7 @@
 <tr><td>ODRÉ (bornes de recharge françaises)</td><td>Votre zone ou celle de votre trajet, à environ 1 km près</td><td>France</td></tr>
 <tr><td>E-Control, goriva.si (prix en Autriche et en Slovénie)</td><td>Votre zone ou celle de votre trajet, à environ 1 km près</td><td>Autriche, Slovénie</td></tr>
 <tr><td>Ministères italien, croate, espagnol et portugais (prix des carburants)</td><td>Rien sur vous : la liste du pays entier, seulement si votre trajet ou la carte y passe</td><td>Italie, Croatie, Espagne, Portugal</td></tr>
-<tr><td>Google ML Kit (lecture des photos)</td><td>Des mesures techniques, jamais la photo ni son texte</td><td>États-Unis</td></tr>
+<tr><td>Google ML Kit (lecture des photos)</td><td>Des mesures techniques et des identifiants du téléphone et de l’installation, jamais la photo ni son texte</td><td>États-Unis</td></tr>
 <tr><td>OpenFreeMap, unpkg</td><td>La zone de carte affichée ou gardée hors ligne ; le chargement du module de carte</td><td>Europe, États-Unis</td></tr>
 <tr><td>Banque centrale européenne (taux de change)</td><td>Rien sur vous : la même demande pour tous (le taux du jour, et les taux des trois dernières années quand vous comptez en euros et qu’un plein payé en francs attend le taux de son jour)</td><td>Union européenne (siège à Francfort)</td></tr>
 </table>
